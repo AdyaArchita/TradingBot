@@ -1,0 +1,5 @@
+[22:20:37] | trading_bot | INFO | Logging initialized Successfully. Outputting to console and 'trading_bot.log'
+[22:20:39] | trading_bot.client | INFO | Binance Client initialized for Futures Testnet.
+[22:20:40] | trading_bot.client | INFO | Successfully connected to Binance Futures Testnet API.
+[22:20:40] | trading_bot.orders | INFO | Sending SELL LIMIT order for BTCUSDT (Qty: 0.001)...
+[22:20:40] | trading_bot.orders | INFO | Order Successful! [ID: 13035075388] [Status: NEW] [Executed Qty: 0.0000] [Avg Price: 0.00]
